@@ -43,11 +43,11 @@ public class TrainSearchImpl implements TrainSearchService {
 
         return trains.stream()
                 .map(train -> new TrainSearchDTO(
-                        train.getTrainNumber(),
                         train.getCoachType(),
-                        train.getFromStation(),
+                        train.getJourneyDate(),
                         train.getToStation(),
-                        train.getJourneyDate()
+                        train.getFromStation(),
+                        train.getTrainNumber()
                 ))
                 .toList();
     }
