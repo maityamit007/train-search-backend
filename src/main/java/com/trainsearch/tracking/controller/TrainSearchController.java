@@ -1,6 +1,7 @@
 package com.trainsearch.tracking.controller;
 
 import com.trainsearch.tracking.dao.TrainSearchDAO;
+import com.trainsearch.tracking.dto.NotificationDTO;
 import com.trainsearch.tracking.dto.TrainSearchDTO;
 import com.trainsearch.tracking.service.TrainSearchService;
 import org.springframework.web.bind.annotation.*;
@@ -22,7 +23,6 @@ public class TrainSearchController {
     public TrainSearchDAO save(@RequestBody TrainSearchDTO request) {
         return service.saveTrain(request);
     }
-
 
     @GetMapping
     public List<TrainSearchDTO> getAllTrains() {
